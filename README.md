@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1046-last-stone-weight](https://github.com/Ayush321Raj/75DaysLeetCodeChallenge/tree/master/1046-last-stone-weight) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Ayush321Raj/75DaysLeetCodeChallenge/tree/master/1584-min-cost-to-connect-all-points) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/Ayush321Raj/75DaysLeetCodeChallenge/tree/main/1851-minimum-interval-to-include-each-query/) | Hard |
+| [1899-merge-triplets-to-form-target-triplet](https://github.com/Ayush321Raj/75DaysLeetCodeChallenge/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [2013-detect-squares](https://github.com/Ayush321Raj/75DaysLeetCodeChallenge/tree/master/2013-detect-squares) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Ayush321Raj/75DaysLeetCodeChallenge/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2196-create-binary-tree-from-descriptions](https://github.com/Ayush321Raj/75DaysLeetCodeChallenge/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
@@ -422,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/Ayush321Raj/75DaysLeetCodeChallenge/tree/master/0678-valid-parenthesis-string) |
 | [0763-partition-labels](https://github.com/Ayush321Raj/75DaysLeetCodeChallenge/tree/main/0763-partition-labels/) | Medium |
 | [0846-hand-of-straights](https://github.com/Ayush321Raj/75DaysLeetCodeChallenge/tree/master/0846-hand-of-straights) |
+| [1899-merge-triplets-to-form-target-triplet](https://github.com/Ayush321Raj/75DaysLeetCodeChallenge/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Ayush321Raj/75DaysLeetCodeChallenge/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/Ayush321Raj/75DaysLeetCodeChallenge/tree/main/3635-earliest-finish-time-for-land-and-water-rides-ii/) | Medium |
 | [3689-maximum-total-subarray-value-i](https://github.com/Ayush321Raj/75DaysLeetCodeChallenge/tree/master/3689-maximum-total-subarray-value-i) |
