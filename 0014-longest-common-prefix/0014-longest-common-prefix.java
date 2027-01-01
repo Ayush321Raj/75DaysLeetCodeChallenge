@@ -1,33 +1,22 @@
 class Solution {
-
     public String longestCommonPrefix(String[] strs) {
 
-        // Edge case
-        if (strs == null || strs.length == 0) {
-            return "";
-        }
+        StringBuilder prefix = new StringBuilder();
 
-        // Take first string
-        String first = strs[0];
+        for (int i = 0; i < strs[0].length(); i++) {
 
-        // Traverse each character
-        for (int i = 0; i < first.length(); i++) {
+            char ch = strs[0].charAt(i);
 
-            char ch = first.charAt(i);
-
-            // Compare with all strings
             for (int j = 1; j < strs.length; j++) {
 
-                // Out of bounds OR mismatch
-                if (i >= strs[j].length() ||
-                    strs[j].charAt(i) != ch) {
-
-                    return first.substring(0, i);
+                if (i >= strs[j].length() || strs[j].charAt(i) != ch) {
+                    return prefix.toString();
                 }
             }
+
+            prefix.append(ch);
         }
 
-        // Entire first string is common
-        return first;
+        return prefix.toString();
     }
 }
